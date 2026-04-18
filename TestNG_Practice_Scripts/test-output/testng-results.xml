@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="3" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-16T08:06:58 IST" name="Enabled" finished-at="2026-04-16T08:06:58 IST" duration-ms="61">
+    <groups>
+    </groups>
+    <test started-at="2026-04-16T08:06:58 IST" name="Test" finished-at="2026-04-16T08:06:58 IST" duration-ms="61">
+      <class name="bascisScript.Enabled">
+        <test-method signature="signUp()[pri:0, instance:bascisScript.Enabled@18078bef]" started-at="2026-04-16T08:06:58 IST" name="signUp" finished-at="2026-04-16T08:06:58 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signUp -->
+        <test-method signature="homePage()[pri:2, instance:bascisScript.Enabled@18078bef]" started-at="2026-04-16T08:06:58 IST" name="homePage" finished-at="2026-04-16T08:06:58 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- homePage -->
+      </class> <!-- bascisScript.Enabled -->
+    </test> <!-- Test -->
+  </suite> <!-- Enabled -->
+</testng-results>
